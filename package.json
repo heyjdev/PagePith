@@ -14,7 +14,7 @@
     "check": "npm test && npm run build && npm run test:snyk"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.22.2"
   },
   "dependencies": {
     "@mozilla/readability": "0.6.0",
@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "esbuild": "0.25.6",
-    "jsdom": "29.1.1",
+    "jsdom": "31.0.1",
     "snyk": "1.1309.0"
   },
   "license": "MIT"

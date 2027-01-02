@@ -1,6 +1,6 @@
 {
   "name": "pagepith",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "Local-first Chrome extension that turns the useful core of a page into clean Markdown.",

@@ -20,7 +20,7 @@ Do not share payment details, passwords, verification codes, or account recovery
 ## 2. Production package
 
 - [x] Manifest V3.
-- [x] Version `0.1.0` selected for the first candidate.
+- [x] Version `0.2.0` selected for the first candidate.
 - [x] Permissions limited to `activeTab` and `scripting`.
 - [x] Runtime dependencies bundled locally.
 - [x] No telemetry, external requests, or remote-hosted runtime code.
